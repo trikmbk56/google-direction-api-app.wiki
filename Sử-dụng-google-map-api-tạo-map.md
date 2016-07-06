@@ -50,7 +50,8 @@ function initMap() {
 
 ### Phân tích code:
 * HTML + CSS: Không có gì  
-* JS: Hàm loadScript để load google map API  
+* JS:  
+Hàm loadScript để load google map API  
 Hàm initMap để tạo google map và hiển thị trong thẻ div có id="map-canvas"  
 Các thông số center, zoom là các map options  
 {lat: 35.6894875, lng: 139.6917064} là tọa độ Tokyo trên google map
